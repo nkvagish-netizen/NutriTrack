@@ -11,4 +11,8 @@ A Python program to track daily food intake, oil usage, and calories with BMI-ba
 
 ## ▶ How to Run
 ```bash
-python tracker.py 
+python tracker.py
+
+## 📸 Screenshots  
+Here’s how the program looks when running:  
+![Sample Output](screenshot.png)
